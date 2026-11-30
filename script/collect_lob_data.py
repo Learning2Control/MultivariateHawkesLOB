@@ -8,5 +8,5 @@ if __name__ == "__main__":
     
     args = parser.parse_args()
 
-    lob_recorder = LobRecorder(args.symbol, saving_path = args.path)
+    lob_recorder = LobRecorder(args.symbol, saving_path = args.path, recording_duration=1800)
     lob_recorder.run()

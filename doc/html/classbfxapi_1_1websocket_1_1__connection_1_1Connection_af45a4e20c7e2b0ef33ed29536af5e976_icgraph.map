@@ -1,0 +1,9 @@
+<map id="bfxapi.websocket._connection.Connection.open" name="bfxapi.websocket._connection.Connection.open">
+<area shape="rect" id="Node000001" title=" " alt="" coords="713,49,936,89"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1websocket_1_1__connection_1_1Connection.html#a918d7239e3846920696f89b6368b9970" title=" " alt="" coords="396,5,624,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="699,57,624,48,625,43,700,52"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__client_1_1BfxWebSocketClient.html#a51c9a9a9a87f7824c30a5d66dfae92fb" title=" " alt="" coords="355,85,665,125"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="700,86,666,90,665,84,699,80"/>
+<area shape="rect" id="Node000004" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__client_1_1BfxWebSocketClient.html#a18fa439821d971f3966d9ed004f05b9e" title=" " alt="" coords="5,85,307,125"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="341,107,307,107,307,102,341,102"/>
+</map>

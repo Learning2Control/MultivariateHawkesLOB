@@ -1,0 +1,17 @@
+<map id="bfxapi.websocket._handlers.public_channels_handler.PublicChannelsHandler.handle" name="bfxapi.websocket._handlers.public_channels_handler.PublicChannelsHandler.handle">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,249,348,289"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1websocket_1_1__handlers_1_1public__channels__handler_1_1PublicChannelsHandler.html#a4b78488d12ae88ec0b90a3a420937c7d" title=" " alt="" coords="396,5,695,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,247,226,209,273,161,331,111,395,69,407,63,409,68,397,74,334,115,277,165,230,212,196,250"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1websocket_1_1__handlers_1_1public__channels__handler_1_1PublicChannelsHandler.html#a9563491e82d1fe4f286dd12d8ad5fced" title=" " alt="" coords="396,84,695,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="208,246,290,198,395,148,414,140,416,145,397,152,293,202,210,251"/>
+<area shape="rect" id="Node000004" href="$classbfxapi_1_1websocket_1_1__handlers_1_1public__channels__handler_1_1PublicChannelsHandler.html#ab6aa9f6896e221150937c1fe2085db63" title=" " alt="" coords="396,163,695,217"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="271,246,403,218,404,223,272,251"/>
+<area shape="rect" id="Node000005" href="$classbfxapi_1_1websocket_1_1__handlers_1_1public__channels__handler_1_1PublicChannelsHandler.html#a4a7ed5b3e7aed7a924eba20cf9d59031" title=" " alt="" coords="396,241,695,296"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="348,266,382,266,382,271,348,271"/>
+<area shape="rect" id="Node000006" href="$classbfxapi_1_1websocket_1_1__handlers_1_1public__channels__handler_1_1PublicChannelsHandler.html#aad8272669ee9a771e16355869383cf7b" title=" " alt="" coords="396,320,695,375"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="272,286,404,314,403,320,271,291"/>
+<area shape="rect" id="Node000007" href="$classbfxapi_1_1websocket_1_1__handlers_1_1public__channels__handler_1_1PublicChannelsHandler.html#aaa54a2ed7bc5281f40d1b1009914fefc" title=" " alt="" coords="396,399,695,453"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="211,286,294,334,397,384,419,392,418,397,395,388,291,339,208,291"/>
+<area shape="rect" id="Node000008" href="$classbfxapi_1_1websocket_1_1__handlers_1_1public__channels__handler_1_1PublicChannelsHandler.html#aac19a694ed6a3e044d54fb9e19a8f2d8" title=" " alt="" coords="396,477,695,532"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="196,287,230,324,277,372,334,421,397,462,412,470,409,474,395,467,331,425,273,376,226,328,192,290"/>
+</map>

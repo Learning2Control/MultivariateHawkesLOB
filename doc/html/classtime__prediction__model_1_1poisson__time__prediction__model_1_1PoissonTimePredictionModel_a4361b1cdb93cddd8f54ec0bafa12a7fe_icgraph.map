@@ -1,0 +1,9 @@
+<map id="time_prediction_model.poisson_time_prediction_model.PoissonTimePredictionModel._get_beta_converted_for_simulation" name="time_prediction_model.poisson_time_prediction_model.PoissonTimePredictionModel._get_beta_converted_for_simulation">
+<area shape="rect" id="Node000001" title=" " alt="" coords="951,5,1217,75"/>
+<area shape="rect" id="Node000002" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#ad2faffe526e7f72f5262307d42a11af9" title=" " alt="" coords="612,13,903,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="937,43,903,43,903,37,937,37"/>
+<area shape="rect" id="Node000003" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#af3682343ab718fe0cea3c54a50b8c86d" title=" " alt="" coords="297,5,564,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="598,43,564,43,564,37,598,37"/>
+<area shape="rect" id="Node000004" href="$classtime__prediction__model_1_1time__prediction__model_1_1TimePredictionModel.html#abdbc203d021923b0e32e6da55ac75f18" title=" " alt="" coords="5,5,249,75"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="284,43,250,43,250,37,284,37"/>
+</map>

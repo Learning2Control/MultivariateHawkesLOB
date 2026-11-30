@@ -1,0 +1,10 @@
+<map id="time_prediction_model.moving_average_time_prediction_model.MovingAverageTimePredictionModel._get_predicted_event_after_current_time" name="time_prediction_model.moving_average_time_prediction_model.MovingAverageTimePredictionModel._get_predicted_event_after_current_time">
+<area shape="rect" id="Node000001" title=" " alt="" coords="619,56,892,140"/>
+<area shape="rect" id="Node000002" href="$classtime__prediction__model_1_1moving__average__time__prediction__model_1_1MovingAverageTimePredictionModel.html#a2230945ad84013dfeb5107efd2d53877" title=" " alt="" coords="297,5,571,89"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="605,77,570,72,571,66,605,72"/>
+<area shape="rect" id="Node000004" href="$classtime__prediction__model_1_1naive__time__prediction__model_1_1NaiveTimePredictionModel.html#a4ca322428ec5f8d6b6ae7ea850497881" title=" " alt="" coords="307,114,561,183"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="606,124,562,131,561,126,605,119"/>
+<area shape="rect" id="Node000003" href="$classtime__prediction__model_1_1time__prediction__model_1_1TimePredictionModel.html#abdbc203d021923b0e32e6da55ac75f18" title=" " alt="" coords="5,63,249,133"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="284,75,250,80,249,75,283,70"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="293,128,249,121,250,116,294,123"/>
+</map>

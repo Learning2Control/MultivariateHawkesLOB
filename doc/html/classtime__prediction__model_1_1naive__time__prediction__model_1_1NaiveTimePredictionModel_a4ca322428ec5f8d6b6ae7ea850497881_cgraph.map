@@ -1,0 +1,9 @@
+<map id="time_prediction_model.naive_time_prediction_model.NaiveTimePredictionModel.predict_next_event_time_from_current_time" name="time_prediction_model.naive_time_prediction_model.NaiveTimePredictionModel.predict_next_event_time_from_current_time">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,260,125"/>
+<area shape="rect" id="Node000002" href="$classtime__prediction__model_1_1naive__time__prediction__model_1_1NaiveTimePredictionModel.html#a4b822a1b4fad315ea65e7c82647f6a72" title=" " alt="" coords="317,5,572,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="260,67,303,60,304,65,261,73"/>
+<area shape="rect" id="Node000003" href="$classtime__prediction__model_1_1moving__average__time__prediction__model_1_1MovingAverageTimePredictionModel.html#a666432b364afa9ca79d6254b6e628b85" title=" " alt="" coords="308,99,581,183"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="261,109,295,114,294,120,260,114"/>
+<area shape="rect" id="Node000004" href="$classtime__prediction__model_1_1moving__average__time__prediction__model_1_1MovingAverageTimePredictionModel.html#a394972d290f2cc7772edc9f3676b4a93" title=" " alt="" coords="629,107,924,176"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="581,139,616,139,616,144,581,144"/>
+</map>

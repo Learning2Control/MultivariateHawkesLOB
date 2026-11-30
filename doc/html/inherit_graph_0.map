@@ -1,0 +1,23 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,189,55,214"/>
+<area shape="rect" id="Node000001" href="$classbfxapi_1_1websocket_1_1__connection_1_1Connection.html" title=" " alt="" coords="133,69,356,109"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="46,176,70,148,101,123,136,107,138,112,104,128,74,152,50,179"/>
+<area shape="rect" id="Node000004" href="$classevents__extractor_1_1lob__events__extractor_1_1LOBEventsExtractor.html" title=" " alt="" coords="139,138,351,193"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="68,192,138,181,139,186,69,198"/>
+<area shape="rect" id="Node000005" href="$classtime__prediction__model_1_1time__prediction__model_1_1TimePredictionModel.html" title=" " alt="" coords="103,217,387,257"/>
+<area shape="poly" id="edge5_Node000000_Node000005" title=" " alt="" coords="69,205,126,215,125,220,68,210"/>
+<area shape="rect" id="Node000010" href="$classtime__prediction__tester_1_1TimePredictionTester.html" title=" " alt="" coords="142,281,347,321"/>
+<area shape="poly" id="edge10_Node000000_Node000010" title=" " alt="" coords="52,223,75,247,104,267,143,283,141,288,101,272,72,251,48,227"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__bucket_1_1BfxWebSocketBucket.html" title=" " alt="" coords="447,5,736,45"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="367,64,482,43,483,48,368,69"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__client_1_1BfxWebSocketClient.html" title=" " alt="" coords="453,69,729,109"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="370,87,453,87,453,92,370,92"/>
+<area shape="rect" id="Node000006" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html" title=" " alt="" coords="458,134,725,189"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="350,212,466,186,467,191,351,217"/>
+<area shape="rect" id="Node000008" href="$classtime__prediction__model_1_1moving__average__time__prediction__model_1_1MovingAverageTimePredictionModel.html" title=" " alt="" coords="435,213,748,267"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="401,236,434,236,434,241,400,241"/>
+<area shape="rect" id="Node000009" href="$classtime__prediction__model_1_1naive__time__prediction__model_1_1NaiveTimePredictionModel.html" title=" " alt="" coords="464,291,719,346"/>
+<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="349,258,387,267,479,289,478,294,386,272,348,263"/>
+<area shape="rect" id="Node000007" href="$classtime__prediction__model_1_1poisson__time__prediction__model_1_1PoissonTimePredictionModel.html" title=" " alt="" coords="796,134,1063,189"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="738,159,796,159,796,164,738,164"/>
+</map>

@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['daily_5fchange_0',['daily_change',['../classbfxapi_1_1types_1_1dataclasses_1_1FundingCurrencyTicker.html#a1fd3de6ccfa7ce270429d4be03c8b72d',1,'bfxapi.types.dataclasses.FundingCurrencyTicker.daily_change'],['../classbfxapi_1_1types_1_1dataclasses_1_1TradingPairTicker.html#a03251518d50f308bddc356dd53697235',1,'bfxapi.types.dataclasses.TradingPairTicker.daily_change']]],
+  ['daily_5fchange_5frelative_1',['daily_change_relative',['../classbfxapi_1_1types_1_1dataclasses_1_1TradingPairTicker.html#a3e8ee7ec380c0cfa0efcc80ad2de9abc',1,'bfxapi.types.dataclasses.TradingPairTicker.daily_change_relative'],['../classbfxapi_1_1types_1_1dataclasses_1_1FundingCurrencyTicker.html#ad5819f4f0ddf00537c4476b9385fe489',1,'bfxapi.types.dataclasses.FundingCurrencyTicker.daily_change_relative']]],
+  ['data_2',['data',['../classbfxapi_1_1types_1_1notification_1_1Notification.html#af30cdf3d2867fcf0640be8474aef79d8',1,'bfxapi::types::notification::Notification']]],
+  ['default_3',['default',['../namespacescript_1_1convert__lob__data.html#a6d089f25e7963abeffb77b199c09a767',1,'script.convert_lob_data.default'],['../namespacescript_1_1collect__lob__data.html#ad0e607cca1ac86e7801f9f052d47e0fd',1,'script.collect_lob_data.default']]],
+  ['deposit_5fid_4',['deposit_id',['../classbfxapi_1_1types_1_1dataclasses_1_1InvoiceSubmission_1_1Payment.html#a9355ae2ecc0290e1c0369dd169b6da64',1,'bfxapi::types::dataclasses::InvoiceSubmission::Payment']]],
+  ['depositaddress_5',['DepositAddress',['../namespacebfxapi_1_1types_1_1serializers.html#af7273ac3b7b8b1376a6de552b3334f16',1,'bfxapi::types::serializers']]],
+  ['deriv_5fprice_6',['deriv_price',['../classbfxapi_1_1types_1_1dataclasses_1_1DerivativesStatus.html#a5f3946e1656f021d46dc8d4980e08bda',1,'bfxapi::types::dataclasses::DerivativesStatus']]],
+  ['derivativepositioncollateral_7',['DerivativePositionCollateral',['../namespacebfxapi_1_1types_1_1serializers.html#a7251fa95e3ab5b3801bf37cfa3d916e3',1,'bfxapi::types::serializers']]],
+  ['derivativepositioncollaterallimits_8',['DerivativePositionCollateralLimits',['../namespacebfxapi_1_1types_1_1serializers.html#aaba772c3c6a4981307e595026f31063f',1,'bfxapi::types::serializers']]],
+  ['derivativesstatus_9',['DerivativesStatus',['../namespacebfxapi_1_1types_1_1serializers.html#a67c4d023008a39fd47342376832b92bf',1,'bfxapi::types::serializers']]],
+  ['description_10',['description',['../classbfxapi_1_1types_1_1dataclasses_1_1Ledger.html#a2681f3008139476e86d58f759e47b2ee',1,'bfxapi::types::dataclasses::Ledger']]],
+  ['destination_5faddress_11',['destination_address',['../classbfxapi_1_1types_1_1dataclasses_1_1Movement.html#a99f4cfdec922049ed7a3c15906b8c692',1,'bfxapi::types::dataclasses::Movement']]],
+  ['df_12',['df',['../namespacescript_1_1predict__mid__price__events.html#ae7431db480a33ca7e51631bc767482c7',1,'script.predict_mid_price_events.df'],['../namespacescript_1_1train__multivariate__hawkes__with__greedy__b__all__training__periods__bi.html#abf846679fbf8babca079ec06117fe75c',1,'script.train_multivariate_hawkes_with_greedy_b_all_training_periods_bi.df']]],
+  ['duration_13',['duration',['../classbfxapi_1_1types_1_1dataclasses_1_1InvoiceSubmission.html#aff98cf357c4f9e98d67d79d551bf4f34',1,'bfxapi::types::dataclasses::InvoiceSubmission']]],
+  ['duration_5flend_14',['duration_lend',['../classbfxapi_1_1types_1_1dataclasses_1_1FundingInfo.html#ad997ca77fef7ff11cde970f49ea3f338',1,'bfxapi::types::dataclasses::FundingInfo']]],
+  ['duration_5floan_15',['duration_loan',['../classbfxapi_1_1types_1_1dataclasses_1_1FundingInfo.html#ab04f18e2ad04dea38bbf318d41bc91e4',1,'bfxapi::types::dataclasses::FundingInfo']]]
+];

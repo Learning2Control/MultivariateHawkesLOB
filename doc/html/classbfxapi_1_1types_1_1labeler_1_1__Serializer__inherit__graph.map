@@ -1,0 +1,11 @@
+<map id="bfxapi.types.labeler._Serializer" name="bfxapi.types.labeler._Serializer">
+<area shape="rect" id="Node000001" title=" " alt="" coords="101,79,256,119"/>
+<area shape="rect" id="Node000004" href="$classbfxapi_1_1types_1_1labeler_1_1__RecursiveSerializer.html" title=" " alt="" coords="5,167,160,207"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="149,130,106,168,102,164,145,126"/>
+<area shape="rect" id="Node000005" href="$classbfxapi_1_1types_1_1notification_1_1__Notification.html" title=" " alt="" coords="184,167,368,207"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="212,126,256,164,253,168,209,130"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="103,5,175,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,42,171,77,167,80,148,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="199,5,238,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,44,191,80,186,77,204,42"/>
+</map>

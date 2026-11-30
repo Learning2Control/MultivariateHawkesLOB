@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['univariate_5flob_5fevents_5fextractor_2epy_0',['univariate_lob_events_extractor.py',['../univariate__lob__events__extractor_8py.html',1,'']]],
+  ['univariatelobeventsextractor_1',['UnivariateLOBEventsExtractor',['../classevents__extractor_1_1univariate__lob__events__extractor_1_1UnivariateLOBEventsExtractor.html',1,'events_extractor::univariate_lob_events_extractor']]],
+  ['unknownchannelerror_2',['UnknownChannelError',['../classbfxapi_1_1websocket_1_1exceptions_1_1UnknownChannelError.html',1,'bfxapi::websocket::exceptions']]],
+  ['unknowneventerror_3',['UnknownEventError',['../classbfxapi_1_1websocket_1_1exceptions_1_1UnknownEventError.html',1,'bfxapi::websocket::exceptions']]],
+  ['unknowngenericerror_4',['UnknownGenericError',['../classbfxapi_1_1rest_1_1exceptions_1_1UnknownGenericError.html',1,'bfxapi::rest::exceptions']]],
+  ['unknownsubscriptionerror_5',['UnknownSubscriptionError',['../classbfxapi_1_1websocket_1_1exceptions_1_1UnknownSubscriptionError.html',1,'bfxapi::websocket::exceptions']]],
+  ['unsettled_5finterest_6',['unsettled_interest',['../classbfxapi_1_1types_1_1dataclasses_1_1Wallet.html#a74a8720140dc9a698f7aa51ec3dabb7a',1,'bfxapi::types::dataclasses::Wallet']]],
+  ['unsubscribe_7',['unsubscribe',['../classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__bucket_1_1BfxWebSocketBucket.html#a0af3ddcf55362a73f2ef738f59c536f2',1,'bfxapi.websocket._client.bfx_websocket_bucket.BfxWebSocketBucket.unsubscribe()'],['../classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__client_1_1BfxWebSocketClient.html#a2d1cec6e2039421f621c8b1363ef5d8c',1,'bfxapi.websocket._client.bfx_websocket_client.BfxWebSocketClient.unsubscribe()']]],
+  ['update_8',['update',['../classbfxapi_1_1lob__recorder_1_1OrderBook.html#a21e03868d41032c83be40ec48f95b822',1,'bfxapi::lob_recorder::OrderBook']]],
+  ['update_5forder_9',['update_order',['../classbfxapi_1_1rest_1_1endpoints_1_1rest__auth__endpoints_1_1RestAuthEndpoints.html#a717362c42627b88f30fb7910b923d0f1',1,'bfxapi.rest.endpoints.rest_auth_endpoints.RestAuthEndpoints.update_order()'],['../classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__inputs_1_1BfxWebSocketInputs.html#a604e2f2e7585edd124471b55019c1e6c',1,'bfxapi.websocket._client.bfx_websocket_inputs.BfxWebSocketInputs.update_order()']]],
+  ['updated_5fat_10',['updated_at',['../classbfxapi_1_1types_1_1dataclasses_1_1InvoiceSubmission_1_1Payment.html#aace43cf22f02304d67fad67b9c00f57e',1,'bfxapi.types.dataclasses.InvoiceSubmission.Payment.updated_at'],['../classbfxapi_1_1types_1_1dataclasses_1_1MerchantUnlinkedDeposit.html#a3f641f926ebe914a471ed5b268609ad6',1,'bfxapi.types.dataclasses.MerchantUnlinkedDeposit.updated_at']]],
+  ['usage_11',['Usage',['../md__2home_2hilton_2github__forks_2MultivariateHawkesLOB_2README.html#autotoc_md6',1,'']]],
+  ['user_5fpl_12',['user_pl',['../classbfxapi_1_1types_1_1dataclasses_1_1BaseMarginInfo.html#ad8df7ee086e94ce8790833d9e41dcb94',1,'bfxapi::types::dataclasses::BaseMarginInfo']]],
+  ['user_5fswaps_13',['user_swaps',['../classbfxapi_1_1types_1_1dataclasses_1_1BaseMarginInfo.html#a0494e4c242c715a939fdef15dbf1c899',1,'bfxapi::types::dataclasses::BaseMarginInfo']]],
+  ['userinfo_14',['userinfo',['../classbfxapi_1_1types_1_1dataclasses_1_1UserInfo.html',1,'bfxapi.types.dataclasses.UserInfo'],['../namespacebfxapi_1_1types_1_1serializers.html#a149816c5709a70a97301127036339bb7',1,'bfxapi.types.serializers.UserInfo']]],
+  ['username_15',['username',['../classbfxapi_1_1types_1_1dataclasses_1_1Leaderboard.html#ac89c60650d0e7b97877d59687d0f2452',1,'bfxapi.types.dataclasses.Leaderboard.username'],['../classbfxapi_1_1types_1_1dataclasses_1_1UserInfo.html#ae59263e73b02a8b80d5e1ab37cbc897b',1,'bfxapi.types.dataclasses.UserInfo.username']]]
+];

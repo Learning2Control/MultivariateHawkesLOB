@@ -1,0 +1,17 @@
+<map id="time_prediction_model.hawkes_time_prediction_model.HawkesTimePredictionModel.predict_next_event_time_from_current_time" name="time_prediction_model.hawkes_time_prediction_model.HawkesTimePredictionModel.predict_next_event_time_from_current_time">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,236,272,305"/>
+<area shape="rect" id="Node000002" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#ad2faffe526e7f72f5262307d42a11af9" title=" " alt="" coords="320,199,611,254"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,250,306,245,307,251,273,255"/>
+<area shape="rect" id="Node000008" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#a865027423f1eb0d6b0d7bc47ae81ce6d" title=" " alt="" coords="332,279,599,348"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="273,285,319,291,318,297,272,291"/>
+<area shape="rect" id="Node000003" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#a124fde0ebb8daf6c6f0f4516c0a58f14" title=" " alt="" coords="659,5,925,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="496,197,568,141,612,111,657,84,670,78,673,83,660,89,614,116,571,146,500,201"/>
+<area shape="rect" id="Node000004" href="$classtime__prediction__model_1_1poisson__time__prediction__model_1_1PoissonTimePredictionModel.html#a4361b1cdb93cddd8f54ec0bafa12a7fe" title=" " alt="" coords="659,99,925,168"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="561,197,656,169,658,174,562,202"/>
+<area shape="rect" id="Node000005" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#a643be160cffeb62633e6364a575678d8" title=" " alt="" coords="659,192,925,261"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="611,224,645,224,645,229,611,229"/>
+<area shape="rect" id="Node000006" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#adc1ec308d26be546464c71c611053528" title=" " alt="" coords="659,285,925,355"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="567,252,611,264,662,279,661,284,610,269,566,257"/>
+<area shape="rect" id="Node000007" href="$classtime__prediction__model_1_1poisson__time__prediction__model_1_1PoissonTimePredictionModel.html#a9e1994ff9b49c2f7e2d56e9f40084dcd" title=" " alt="" coords="659,379,925,448"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="594,252,612,265,624,277,631,290,638,316,644,341,650,353,661,365,665,369,662,373,657,369,645,356,639,343,632,317,626,292,620,280,609,269,591,256"/>
+</map>

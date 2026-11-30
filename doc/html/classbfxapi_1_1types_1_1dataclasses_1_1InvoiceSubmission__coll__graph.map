@@ -1,0 +1,9 @@
+<map id="bfxapi.types.dataclasses.InvoiceSubmission" name="bfxapi.types.dataclasses.InvoiceSubmission">
+<area shape="rect" id="Node000001" title=" " alt="" coords="159,123,347,163"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1types_1_1labeler_1_1__Type.html" title=" " alt="" coords="5,5,197,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,38,231,120,228,124,125,42"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="222,5,285,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="256,44,256,122,251,122,251,44"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="309,5,355,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="329,45,319,73,305,100,282,124,278,121,301,97,315,70,324,44"/>
+</map>

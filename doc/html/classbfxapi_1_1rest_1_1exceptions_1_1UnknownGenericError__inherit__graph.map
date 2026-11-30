@@ -1,0 +1,7 @@
+<map id="bfxapi.rest.exceptions.UnknownGenericError" name="bfxapi.rest.exceptions.UnknownGenericError">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,237,207"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1exceptions_1_1BfxBaseException.html" title=" " alt="" coords="23,79,219,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,133,124,166,119,166,119,133"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="78,5,165,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,44,124,79,119,79,119,44"/>
+</map>

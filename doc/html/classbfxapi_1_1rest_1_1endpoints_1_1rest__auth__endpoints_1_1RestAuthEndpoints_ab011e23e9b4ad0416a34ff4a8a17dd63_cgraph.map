@@ -1,0 +1,7 @@
+<map id="bfxapi.rest.endpoints.rest_auth_endpoints.RestAuthEndpoints.get_balance_available_for_orders_or_offers" name="bfxapi.rest.endpoints.rest_auth_endpoints.RestAuthEndpoints.get_balance_available_for_orders_or_offers">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,289,60"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1rest_1_1middleware_1_1middleware_1_1Middleware.html#afe6e9705cefa939eb0e2334cd757b0ea" title=" " alt="" coords="337,13,596,53"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,30,323,30,323,35,289,35"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1rest_1_1middleware_1_1middleware_1_1Middleware.html#a2dbacfdf3c88600bc58015111be1af72" title=" " alt="" coords="644,13,952,53"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="596,30,630,30,630,35,596,35"/>
+</map>

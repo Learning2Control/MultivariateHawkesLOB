@@ -1,0 +1,13 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,127,92,152"/>
+<area shape="rect" id="Node000001" href="$classbfxapi_1_1websocket_1_1subscriptions_1_1Book.html" title=" " alt="" coords="140,5,403,31"/>
+<area shape="poly" id="edge112_Node000000_Node000001" title=" " alt="" coords="64,113,95,76,116,57,139,41,169,28,171,33,141,46,119,61,99,79,68,117"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1websocket_1_1subscriptions_1_1Candles.html" title=" " alt="" coords="156,55,387,95"/>
+<area shape="poly" id="edge113_Node000000_Node000002" title=" " alt="" coords="95,119,139,105,183,93,184,98,141,110,97,124"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1websocket_1_1subscriptions_1_1Status.html" title=" " alt="" coords="156,119,387,159"/>
+<area shape="poly" id="edge114_Node000000_Node000003" title=" " alt="" coords="106,137,156,137,156,142,106,142"/>
+<area shape="rect" id="Node000004" href="$classbfxapi_1_1websocket_1_1subscriptions_1_1Ticker.html" title=" " alt="" coords="156,183,387,223"/>
+<area shape="poly" id="edge115_Node000000_Node000004" title=" " alt="" coords="97,154,141,169,184,181,183,186,139,174,95,159"/>
+<area shape="rect" id="Node000005" href="$classbfxapi_1_1websocket_1_1subscriptions_1_1Trades.html" title=" " alt="" coords="156,247,387,287"/>
+<area shape="poly" id="edge116_Node000000_Node000005" title=" " alt="" coords="68,161,99,199,119,217,141,233,166,245,164,250,139,238,116,222,96,203,64,165"/>
+</map>

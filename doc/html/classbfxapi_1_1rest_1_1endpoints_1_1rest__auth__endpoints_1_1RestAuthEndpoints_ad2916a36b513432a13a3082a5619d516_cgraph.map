@@ -1,0 +1,7 @@
+<map id="bfxapi.rest.endpoints.rest_auth_endpoints.RestAuthEndpoints.cancel_funding_offer" name="bfxapi.rest.endpoints.rest_auth_endpoints.RestAuthEndpoints.cancel_funding_offer">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,308,60"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1rest_1_1middleware_1_1middleware_1_1Middleware.html#afe6e9705cefa939eb0e2334cd757b0ea" title=" " alt="" coords="356,13,615,53"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="308,30,342,30,342,35,308,35"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1rest_1_1middleware_1_1middleware_1_1Middleware.html#a2dbacfdf3c88600bc58015111be1af72" title=" " alt="" coords="663,13,971,53"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="615,30,649,30,649,35,615,35"/>
+</map>

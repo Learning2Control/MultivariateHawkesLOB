@@ -1,0 +1,10 @@
+<map id="bfxapi.types.dataclasses.PulseMessage" name="bfxapi.types.dataclasses.PulseMessage">
+<area shape="rect" id="Node000001" title=" " alt="" coords="123,212,311,252"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1types_1_1labeler_1_1__Type.html" title=" " alt="" coords="5,5,197,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,45,103,81,113,119,129,146,150,171,192,210,189,214,146,175,125,149,108,121,98,82,96,45"/>
+<area shape="rect" id="Node000004" href="$classbfxapi_1_1types_1_1dataclasses_1_1PulseProfile.html" title=" " alt="" coords="123,80,311,120"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="131,36,191,78,188,82,128,41"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="336,87,381,113"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="339,124,270,190,242,214,239,210,266,186,336,120"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="220,134,220,212,215,212,215,134"/>
+</map>

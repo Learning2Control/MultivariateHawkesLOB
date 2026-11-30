@@ -1,0 +1,7 @@
+<map id="time_prediction_model.naive_time_prediction_model.NaiveTimePredictionModel" name="time_prediction_model.naive_time_prediction_model.NaiveTimePredictionModel">
+<area shape="rect" id="Node000001" title=" " alt="" coords="20,167,275,221"/>
+<area shape="rect" id="Node000002" href="$classtime__prediction__model_1_1time__prediction__model_1_1TimePredictionModel.html" title=" " alt="" coords="5,79,289,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,132,150,167,145,167,145,132"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="123,5,172,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="150,44,150,79,145,79,145,44"/>
+</map>

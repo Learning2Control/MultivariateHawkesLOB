@@ -1,0 +1,31 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,397,92,422"/>
+<area shape="rect" id="Node000001" href="$classbfxapi_1_1exceptions_1_1BfxBaseException.html" title=" " alt="" coords="140,389,336,429"/>
+<area shape="poly" id="edge84_Node000000_Node000001" title=" " alt="" coords="106,407,140,407,140,412,106,412"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1exceptions_1_1IncompleteCredentialError.html" title=" " alt="" coords="393,5,607,45"/>
+<area shape="poly" id="edge85_Node000001_Node000002" title=" " alt="" coords="241,375,253,308,278,222,297,176,320,132,348,91,382,55,399,43,402,48,386,59,353,95,325,135,302,179,284,224,259,309,246,376"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1exceptions_1_1InvalidCredentialError.html" title=" " alt="" coords="407,69,593,109"/>
+<area shape="poly" id="edge86_Node000001_Node000003" title=" " alt="" coords="244,375,260,319,288,250,328,180,353,147,382,119,405,105,408,110,386,123,357,151,332,183,292,253,265,321,249,377"/>
+<area shape="rect" id="Node000004" href="$classbfxapi_1_1rest_1_1exceptions_1_1NotFoundError.html" title=" " alt="" coords="403,133,597,173"/>
+<area shape="poly" id="edge87_Node000001_Node000004" title=" " alt="" coords="249,375,269,332,298,280,336,228,382,183,403,171,405,176,386,187,340,231,302,283,274,334,254,378"/>
+<area shape="rect" id="Node000005" href="$classbfxapi_1_1rest_1_1exceptions_1_1RequestParametersError.html" title=" " alt="" coords="388,197,612,237"/>
+<area shape="poly" id="edge88_Node000001_Node000005" title=" " alt="" coords="257,376,309,311,344,276,383,247,407,235,409,240,385,252,347,280,313,314,262,380"/>
+<area shape="rect" id="Node000006" href="$classbfxapi_1_1rest_1_1exceptions_1_1UnknownGenericError.html" title=" " alt="" coords="384,261,616,301"/>
+<area shape="poly" id="edge89_Node000001_Node000006" title=" " alt="" coords="274,379,324,344,383,311,414,299,416,304,385,316,327,348,277,383"/>
+<area shape="rect" id="Node000007" href="$classbfxapi_1_1websocket_1_1exceptions_1_1ActionRequiresAuthentication.html" title=" " alt="" coords="393,325,607,365"/>
+<area shape="poly" id="edge90_Node000001_Node000007" title=" " alt="" coords="333,383,417,363,418,368,335,389"/>
+<area shape="rect" id="Node000008" href="$classbfxapi_1_1websocket_1_1exceptions_1_1ConnectionNotOpen.html" title=" " alt="" coords="393,389,607,429"/>
+<area shape="poly" id="edge91_Node000001_Node000008" title=" " alt="" coords="350,407,392,407,392,412,350,412"/>
+<area shape="rect" id="Node000009" href="$classbfxapi_1_1websocket_1_1exceptions_1_1ReconnectionTimeoutError.html" title=" " alt="" coords="393,453,607,493"/>
+<area shape="poly" id="edge92_Node000001_Node000009" title=" " alt="" coords="335,430,418,451,417,456,333,435"/>
+<area shape="rect" id="Node000010" href="$classbfxapi_1_1websocket_1_1exceptions_1_1SubIdError.html" title=" " alt="" coords="393,517,607,557"/>
+<area shape="poly" id="edge93_Node000001_Node000010" title=" " alt="" coords="277,436,327,471,385,503,416,515,414,520,383,508,324,475,274,440"/>
+<area shape="rect" id="Node000011" href="$classbfxapi_1_1websocket_1_1exceptions_1_1UnknownChannelError.html" title=" " alt="" coords="393,581,607,621"/>
+<area shape="poly" id="edge94_Node000001_Node000011" title=" " alt="" coords="262,439,313,504,347,538,385,567,409,579,407,584,383,572,344,542,309,508,257,442"/>
+<area shape="rect" id="Node000012" href="$classbfxapi_1_1websocket_1_1exceptions_1_1UnknownEventError.html" title=" " alt="" coords="393,645,607,685"/>
+<area shape="poly" id="edge95_Node000001_Node000012" title=" " alt="" coords="254,441,274,485,302,536,340,588,386,631,405,643,403,647,382,635,336,591,298,539,269,487,249,443"/>
+<area shape="rect" id="Node000013" href="$classbfxapi_1_1websocket_1_1exceptions_1_1UnknownSubscriptionError.html" title=" " alt="" coords="393,709,607,749"/>
+<area shape="poly" id="edge96_Node000001_Node000013" title=" " alt="" coords="249,442,265,498,292,566,332,636,357,668,386,695,404,707,401,711,382,699,353,671,328,639,288,568,260,499,244,443"/>
+<area shape="rect" id="Node000014" href="$classbfxapi_1_1websocket_1_1exceptions_1_1VersionMismatchError.html" title=" " alt="" coords="393,773,607,813"/>
+<area shape="poly" id="edge97_Node000001_Node000014" title=" " alt="" coords="246,443,259,510,284,595,302,640,325,684,353,724,386,759,402,771,399,775,382,763,348,727,320,686,297,642,278,597,253,511,241,444"/>
+</map>

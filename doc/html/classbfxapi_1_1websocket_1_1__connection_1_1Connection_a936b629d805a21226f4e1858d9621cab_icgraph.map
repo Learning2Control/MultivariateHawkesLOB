@@ -1,0 +1,18 @@
+<map id="bfxapi.websocket._connection.Connection._websocket" name="bfxapi.websocket._connection.Connection._websocket">
+<area shape="rect" id="Node000001" title=" " alt="" coords="840,181,1063,221"/>
+<area shape="rect" id="Node000002" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__bucket_1_1BfxWebSocketBucket.html#ab07fcba52637c50aa1d8a4bdf3f5be8c" title=" " alt="" coords="443,29,770,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="919,174,862,126,828,103,791,84,758,72,760,67,793,79,830,98,865,122,922,170"/>
+<area shape="rect" id="Node000003" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__client_1_1BfxWebSocketClient.html#ac443103bd3c41087318b3fb3cca28ddd" title=" " alt="" coords="449,117,764,157"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="839,181,792,172,725,160,726,155,792,167,840,176"/>
+<area shape="rect" id="Node000004" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__client_1_1BfxWebSocketClient.html#a7e696405f691bb09af6be3f106fb9cd8" title=" " alt="" coords="448,181,765,221"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="826,204,766,204,766,199,826,199"/>
+<area shape="rect" id="Node000005" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__bucket_1_1BfxWebSocketBucket.html#aab0735760e8e539381894ef0e9300665" title=" " alt="" coords="429,245,784,285"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="840,227,792,236,726,248,725,243,792,231,839,221"/>
+<area shape="rect" id="Node000007" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__bucket_1_1BfxWebSocketBucket.html#a0af3ddcf55362a73f2ef738f59c536f2" title=" " alt="" coords="421,309,792,349"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="914,232,859,268,793,300,754,312,753,307,791,295,856,263,911,227"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="666,18,645,11,607,8,573,10,552,15,545,21,549,28,544,30,540,20,550,10,572,5,607,3,646,5,668,13"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="666,106,645,99,607,96,573,98,552,103,545,109,549,116,544,118,540,108,550,98,572,93,607,91,646,93,668,101"/>
+<area shape="rect" id="Node000006" href="$classbfxapi_1_1websocket_1_1__client_1_1bfx__websocket__bucket_1_1BfxWebSocketBucket.html#a53a37c49608f595c247f661eb0d83c91" title=" " alt="" coords="5,277,373,317"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="416,283,374,286,373,281,415,277"/>
+<area shape="poly" id="edge9_Node000007_Node000006" title=" " alt="" coords="407,317,373,314,374,309,408,311"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="time_prediction_model.hawkes_time_prediction_model.HawkesTimePredictionModel._get_hawkes_simulation" name="time_prediction_model.hawkes_time_prediction_model.HawkesTimePredictionModel._get_hawkes_simulation">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,199,296,254"/>
+<area shape="rect" id="Node000002" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#a124fde0ebb8daf6c6f0f4516c0a58f14" title=" " alt="" coords="344,5,611,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,197,253,141,297,111,343,84,356,78,358,83,345,89,300,116,256,146,185,201"/>
+<area shape="rect" id="Node000003" href="$classtime__prediction__model_1_1poisson__time__prediction__model_1_1PoissonTimePredictionModel.html#a4361b1cdb93cddd8f54ec0bafa12a7fe" title=" " alt="" coords="344,99,611,168"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="246,197,342,169,343,174,248,202"/>
+<area shape="rect" id="Node000004" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#a643be160cffeb62633e6364a575678d8" title=" " alt="" coords="344,192,611,261"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="296,224,330,224,330,229,296,229"/>
+<area shape="rect" id="Node000005" href="$classtime__prediction__model_1_1hawkes__time__prediction__model_1_1HawkesTimePredictionModel.html#adc1ec308d26be546464c71c611053528" title=" " alt="" coords="344,285,611,355"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="248,251,343,279,342,284,246,257"/>
+<area shape="rect" id="Node000006" href="$classtime__prediction__model_1_1poisson__time__prediction__model_1_1PoissonTimePredictionModel.html#a9e1994ff9b49c2f7e2d56e9f40084dcd" title=" " alt="" coords="344,379,611,448"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="185,252,256,308,300,338,345,364,358,371,356,375,343,369,297,342,253,312,182,256"/>
+</map>

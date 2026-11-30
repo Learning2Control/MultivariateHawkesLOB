@@ -1,0 +1,7 @@
+<map id="conf.events_conf.events_conf.EventsConf" name="conf.events_conf.events_conf.EventsConf">
+<area shape="rect" id="Node000001" title=" " alt="" coords="51,93,229,133"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,53,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="27,44,28,57,33,68,45,81,60,91,57,95,42,85,28,71,23,58,22,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="229,5,275,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="244,45,225,71,189,95,186,91,221,67,239,42"/>
+</map>
